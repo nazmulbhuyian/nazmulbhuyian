@@ -1,43 +1,115 @@
-<h1 align="center">Hi 👋, I'm Nazmul Bhuyian</h1>
-<h3 align="center">A passionate Full Stack Developer from Bangladesh</h3>
+# Hi, I'm Nazmul Bhuiyan 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nazmulbhuyian&label=Profile%20views&color=0e75b6&style=flat" alt="nazmulbhuyian" /> </p>
+### Software Engineer | Full Stack Developer | Backend Engineer
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=nazmulbhuyian" alt="nazmulbhuyian" /></a> </p>
+I'm a Software Engineer from Bangladesh 🇧🇩, passionate about building scalable, secure, and maintainable web applications.
 
-<p align="left"> <a href="https://twitter.com/bhuyiannaz58596" target="blank"><img src="https://img.shields.io/twitter/follow/bhuyiannaz58596?logo=twitter&style=for-the-badge" alt="bhuyiannaz58596" /></a> </p>
+I specialize in backend development and full-stack engineering, with hands-on experience building SaaS platforms, RESTful APIs, real-time applications, and business management systems.
 
-- 🔭 I’m currently working on Classic It And Sky Mart [Janani Computer](https://jananicomputers.com)
+- 🔭 Currently working on scalable web applications and SaaS solutions.
+- 🌱 Continuously improving my skills in Backend Engineering and System Design.
+- 💻 Interested in building reliable, high-performance software systems.
+- ⚙️ Experienced in API development, database design, and system architecture.
+- 🤝 Open to collaborating on interesting software projects.
+- 📍 Based in Dhaka, Bangladesh.
 
-- 🌱 I’m currently learning Redis, Docker, PostgreSQL, and PHP with a focus on Object-Oriented Programming (OOP) **Redis, Docker, PostgreSQL, and PHP**
+---
 
-- 👯 I’m looking to collaborate on exciting web development projects, especially those involving React, Next.js, or Node.js. Open to both freelance and long-term opportunities. [Vestora Ecommerce](https://vestora.com.bd)
+### 🛠️ Tech Stack & Tools
 
-- 🤝 I’m looking for help with debugging a backend issue in my Node.js/Express project. [News Portal](https://dailyourbangladesh.com)
+**Frontend**
+- React.js
+- Next.js
+- Redux Toolkit
+- Tailwind CSS
+- Bootstrap
 
-- 👨‍💻 All of my projects are available at [ https://nazmul-bhuyian-portfolio.netlify.app ] [https://nazmul-bhuyian-portfolio.netlify.app](https://nazmul-bhuyian-portfolio.netlify.app)
+**Backend**
+- Node.js
+- Express.js
+- NestJS
+- TypeScript
+- PHP
+- Laravel
 
-- 📝 I'm regularly exploring modern backend tools and technologies such as Redis, Docker, PostgreSQL, MongoDB and PHP Node.js OOP to expand my full-stack development skills. [https://nazmul-bhuyian-portfolio.netlify.app](https://nazmul-bhuyian-portfolio.netlify.app)
+**Database & ORM**
+- PostgreSQL
+- MySQL
+- MongoDB
+- Prisma
+- Drizzle ORM
+- Mongoose
 
-- 💬 Ask me about the technologies I’m currently exploring and I've worked on. **Laravel, AWS, System Analysis**
+**Real-time & Background Processing**
+- Socket.IO
+- Redis
+- RabbitMQ
+- BullMQ
 
-- 📫 Want to chat or collaborate? Reach out to me at [nazmulbhuyian000@gmail.com] or hit me up on [https://www.facebook.com/nazmul.nobel.3] and watsapp at [+8801885107155]. **nazmulbhuyian000@gmail.com**
+**DevOps & Tools**
+- Docker
+- Linux
+- Nginx
+- PM2
+- Git & GitHub
+- Postman
+- Swagger
 
-- 📄 I have 2+ years of hands-on experience in full-stack web development. I've worked extensively with JavaScript, React, Node.js, Express.js, MongoDB, and PostgreSQL. I'm also exploring technologies like Redis, Docker, and PHP with OOP to deepen my backend and DevOps skills. [https://drive.google.com/file/d/1nS-6WKvTEpOCdE2TRYcT9Ums9MUdrISK/view?usp=sharing](https://drive.google.com/file/d/1nS-6WKvTEpOCdE2TRYcT9Ums9MUdrISK/view?usp=sharing)
+---
 
-<h3 align="left">Connect with me:</h3>
+### 💼 What I Do
+
+- Backend API Development
+- Full Stack Web Application Development
+- SaaS Application Development
+- Database Design & Optimization
+- Authentication & Authorization
+- Multi-tenant Application Architecture
+- Real-time Communication Systems
+- Background Jobs & Queue Processing
+- Server Deployment & Management
+
+---
+
+### 🚀 Featured Projects
+
+**SaaS & Business Management Systems**
+- Developing scalable business applications.
+- Building multi-tenant architectures.
+- Implementing role-based access control and modular permissions.
+
+**E-commerce & Management Solutions**
+- Product, order, inventory, and customer management.
+- Real-time updates and payment integrations.
+- Backend API architecture and database optimization.
+
+---
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nazmulbhuyian&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nazmulbhuyian&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+### 🤝 Connect With Me
+
 <p align="left">
-<a href="https://twitter.com/bhuyiannaz58596" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="bhuyiannaz58596" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/nazmul-bhuyian-mern-stack-developer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/nazmul-bhuyian-mern-stack-developer" height="30" width="40" /></a>
-<a href="https://fb.com/https://www.facebook.com/nazmul.nobel.3" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/nazmul.nobel.3" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/nazmul.nobel.1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/nazmul.nobel.1" height="30" width="40" /></a>
+  <a href="https://github.com/nazmulbhuyian">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/nazmul-bhuyian-mern-stack-developer/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:nazmulbhuyian000@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://wa.me/8801300048487">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=nazmulbhuyian&show_icons=true&locale=en&layout=compact" alt="nazmulbhuyian" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=nazmulbhuyian&show_icons=true&locale=en" alt="nazmulbhuyian" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nazmulbhuyian&" alt="nazmulbhuyian" /></p>
+⭐ *Building software, solving problems, and learning something new every day.*
